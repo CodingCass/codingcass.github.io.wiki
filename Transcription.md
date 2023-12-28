@@ -74,3 +74,6 @@ Plugins: require specific, unique header text, is stored in WP-content/plugins, 
 * Enable WordPress features with (Add_Theme_Support) (eg. turn on post thumbnails, post formats, and navigation menus)
 * Define functions you wish to reuse in multiple theme template file.
 ***
+* Learn to use:
+> * Autolayout
+> * Components
