@@ -59,3 +59,18 @@ Good for: when you'll find the need for components that are similar to each othe
 # Contract and Invoice
 * Wireframe kits on creativemarket.com
 ***
+# Template Hierarchy, from developer.wordpress.org
+* As discussed, template files are modular, reusable/files, used to generate pages on your WordPress site.
+* Some template files (eg. header and footer templates) are used on all your site's pages, while others are used only under specific conditions(
+## HOW DOES WORDPRESS DECIDE (/DETERMINE) WHICH TEMPLATE FILE(S) TO USE ON INDIVIDUAL PAGES?
+## THEME FUNCTIONS: WHAT IS FUNCTIONS.PHP?
+```
+* Behaves like a WordPress plugin, adding features and functionality to a WordPress site.
+* You can call WordPress functions or define your own functions.
+```
+Plugins: require specific, unique header text, is stored in WP-content/plugins, only executes on page load when activated, applies to all themes; and should have a single purpose.
+# Functions.PHP:
+* You can use WordPress `hooks` (eg. excerpt_length) allows you to change your post excerpt length (from default of 55 words)
+* Enable WordPress features with (Add_Theme_Support) (eg. turn on post thumbnails, post formats, and navigation menus)
+* Define functions you wish to reuse in multiple theme template file.
+***
