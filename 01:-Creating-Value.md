@@ -16,14 +16,8 @@
 ```
 * (Insert README.md)
 ```
-```
-* (List pinned repositories)
-```
 ### Envato
 ```
 * @codingcass
 * CodingCass
-```
-```
-* (If applicable, add more info...)
 ```
