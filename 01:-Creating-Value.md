@@ -12,8 +12,6 @@
 ```
 * @codingcass
 * CodingCass
-```
-```
 * (Insert README.md)
 ```
 ### Envato
