@@ -1,1 +1,1 @@
-TBD
+Money is an exchange of value.
