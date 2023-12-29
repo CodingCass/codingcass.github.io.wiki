@@ -1,1 +1,1 @@
-Welcome to the codingcass.github.io wiki!
+Welcome to the CodingCass wiki!
