@@ -1,6 +1,6 @@
-# Biography Info
-## Instagram
-### Profile Information
+# My Accounts
+## Profile Information
+### Instagram
 ```
 * @thecodingcass
 * CodingCass
@@ -8,15 +8,22 @@
 * Making whacky lil' websites.
 * cassandracarlos.com
 ```
-## GitHub
-### Profile Information
+### GitHub
 ```
 * @codingcass
 * CodingCass
 ```
-## Envato
-### Profile Information
+```
+* (Insert README.md)
+```
+```
+* (List pinned repositories)
+```
+### Envato
 ```
 * @codingcass
 * CodingCass
+```
+```
+* (If applicable, add more info...)
 ```
