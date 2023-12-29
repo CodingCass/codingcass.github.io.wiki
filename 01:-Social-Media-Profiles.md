@@ -1,4 +1,4 @@
-# Social Media
+# Biography Info
 ## Instagram
 ### Profile Information
 ```
